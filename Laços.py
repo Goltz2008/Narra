@@ -9,8 +9,8 @@ total = total + n
 
 print("Total:", total) 
 
-O Principe = input("Digite um nome (ou sair): ") 
+titulo = input("Digite um titulo (ou sair): ") 
 
-while O Principe != "sair":
-print("Voce digitou:", O Principe)
-O Principe = input("Digite um nome (ou sair): ")
+while titulo != "sair":
+print("Voce digitou:", titulo)
+titulo = input("Digite um titulo (ou sair): ")
