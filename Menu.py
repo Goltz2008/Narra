@@ -109,9 +109,92 @@ while opcao != "0":
             print("Nenhum audiobook cadastrado")
 
     elif opcao == "3":
-        print("Voce escolheu Atualizar")
+        numero = input("Qual espaco atualizar (1-5)? ")
+
+        if numero == "1":
+            if titulo1 != "":
+                titulo1 = input("Novo titulo: ")
+                autor1 = input("Novo autor: ")
+                duracao1 = int(input("Nova duracao em minutos: "))
+                preco1 = float(input("Novo valor: "))
+                print("Espaco 1 atualizado")
+            else:
+                print("Espaco 1 esta vazio")
+                
+        elif numero == "2":
+            if titulo2 != "":
+                titulo2 = input("Novo titulo: ")
+                autor2 = input("Novo autor: ")
+                duracao2 = int(input("Nova duracao em minutos: "))
+                preco2 = float(input("Novo valor: "))
+                print("Espaco 2 atualizado")
+            else:
+                print("Espaco 2 esta vazio")
+        elif numero == "3":
+            if titulo3 != "":
+                titulo3 = input("Novo titulo: ")
+                autor3 = input("Novo autor: ")
+                duracao3 = int(input("Nova duracao em minutos: "))
+                preco3 = float(input("Novo valor: "))
+                print("Espaco 3 atualizado")
+            else:
+                print("Espaco 3 esta vazio")
+        elif numero == "4":
+            if titulo4 != "":
+                titulo4 = input("Novo titulo: ")
+                autor4 = input("Novo autor: ")
+                duracao4 = int(input("Nova duracao em minutos: "))
+                preco4 = float(input("Novo valor: "))
+                print("Espaco 4 atualizado")
+            else:
+                print("Espaco 4 esta vazio")
+        elif numero == "5":
+            if titulo5 != "":
+                titulo5 = input("Novo titulo: ")
+                autor5 = input("Novo autor: ")
+                duracao5 = int(input("Nova duracao em minutos: "))
+                preco5 = float(input("Novo valor: "))
+                print("Espaco 5 atualizado")
+            else:
+                print("Espaco 5 esta vazio")
+        else:
+            print("Numero invalido")	
+                
     elif opcao == "4":
-        print("Voce escolheu Excluir")
+        numero = input("Qual espaco excluir (1-5)? ")
+
+        if numero == "1":
+            titulo1 = ""
+            autor1 = ""
+            duracao1 = 0
+            preco1 = 0
+            print("Espaco 1 excluido")
+        elif numero == "2":
+            titulo2 = ""
+            autor2 = ""
+            duracao2 = 0
+            preco2 = 0
+            print("Espaco 2 excluido")
+        elif numero == "3":
+            titulo3 = ""
+            autor3 = ""
+            duracao3 = 0
+            preco3 = 0
+            print("Espaco 3 excluido")
+        elif numero == "4":
+            titulo4 = ""
+            autor4 = ""
+            duracao4 = 0
+            preco4 = 0
+            print("Espaco 4 excluido")
+        elif numero == "5":
+            titulo5 = ""
+            autor5 = ""
+            duracao5 = 0
+            preco5 = 0
+            print("Espaco 5 excluido")
+        else:
+            print("Numero invalido")
     else:
         print("Opcao invalida")
     opcao = input("1-Cadastrar 2-Listar 3-Atualizar 4-Excluir 0-Sair: ")
